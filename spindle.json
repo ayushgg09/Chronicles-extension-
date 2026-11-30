@@ -1,0 +1,18 @@
+{
+    "version": "1.0.0",
+    "name": "Chronicle",
+    "identifier": "chronicle_engine",
+    "author": "Chronicle Contributors (derived from AdventureTime)",
+    "description": "Preset-neutral background State Tracker, Lorebook Agent, World Progression engine, and Custom Module Wizard for Lumiverse. Supplies factual state and long-term memories without overriding your active preset.",
+    "permissions": [
+        "generation",
+        "interceptor",
+        "world_books",
+        "chat_mutation",
+        "characters",
+        "ui_panels",
+        "chats"
+    ],
+    "entry_backend": "dist/backend.js",
+    "entry_frontend": "dist/frontend.js"
+}
