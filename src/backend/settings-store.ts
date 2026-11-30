@@ -180,7 +180,7 @@ export class SettingsStore {
 
         // The dice flags follow the RNG mode and d100 mode follows the flags,
         // as Multihog's panel kept them; see `rng-flags.ts`.
-        Object.assign(settings, {}))
+        
 
         await this.#persist(userId, settings)
         return settings
